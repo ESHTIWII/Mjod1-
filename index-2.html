@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#071326">
+  <meta name="description" content="جميع حسابات وروابط MJOD1 الرسمية، وساحة الدعم.">
+  <title>MJOD1 | Official</title>
+  <style>
+    :root {
+      --bg: #061226;
+      --panel: rgba(12, 29, 54, .82);
+      --panel-2: rgba(17, 39, 68, .78);
+      --gold: #d9b66b;
+      --gold-light: #f0d99d;
+      --text: #f7f3e9;
+      --muted: #a9b5c7;
+      --line: rgba(217, 182, 107, .23);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; min-height: 100vh; padding: 54px 18px 35px;
+      font-family: Tahoma, Arial, sans-serif; color: var(--text);
+      background:
+        radial-gradient(ellipse at 15% 12%, rgba(34, 83, 139, .34), transparent 36%),
+        radial-gradient(ellipse at 88% 78%, rgba(138, 101, 39, .13), transparent 34%),
+        linear-gradient(145deg, #030a16 0%, #081a32 52%, #061226 100%);
+      display: flex; justify-content: center; position: relative; overflow-x: hidden;
+    }
+    body::before, body::after {
+      content: ""; position: fixed; pointer-events: none; border-radius: 50%;
+      filter: blur(70px); z-index: 0;
+    }
+    body::before { width: 280px; height: 280px; background: rgba(40, 103, 171, .16); top: 4%; right: -110px; }
+    body::after { width: 240px; height: 240px; background: rgba(190, 145, 61, .10); bottom: 0; left: -100px; }
+    .wrap { width: 100%; max-width: 540px; position: relative; z-index: 1; }
+    .top-mark {
+      text-align: center; color: var(--gold); font-size: 11px; letter-spacing: 4px;
+      margin: 0 0 18px; opacity: .9; direction: ltr;
+    }
+    .profile, .section {
+      background: linear-gradient(145deg, rgba(16, 37, 66, .91), rgba(7, 20, 39, .94));
+      border: 1px solid var(--line); border-radius: 23px;
+      box-shadow: 0 22px 65px rgba(0, 0, 0, .30), inset 0 1px rgba(255,255,255,.035);
+      backdrop-filter: blur(14px);
+    }
+    .profile { text-align: center; padding: 30px 23px 24px; margin-bottom: 22px; }
+    .avatar {
+      width: 108px; height: 108px; border-radius: 50%; margin: 0 auto 15px;
+      display: block; object-fit: cover; background: #10233d;
+      border: 2px solid var(--gold); padding: 3px;
+      box-shadow: 0 0 0 7px rgba(217,182,107,.07), 0 8px 28px rgba(0,0,0,.35);
+    }
+    h1 { font-size: 29px; margin: 0 0 8px; letter-spacing: 1.4px; color: var(--gold-light); }
+    .followers { color: var(--gold); font-size: 12px; margin: 0 0 12px; direction: ltr; }
+    .bio { margin: 0; color: #c0cada; font-size: 14px; line-height: 1.9; }
+    .section { padding: 23px 20px; margin-top: 18px; }
+    .section-head { display: flex; align-items: center; gap: 12px; margin-bottom: 17px; }
+    .section-head::before, .section-head::after {
+      content: ""; height: 1px; flex: 1; background: linear-gradient(90deg, transparent, var(--line));
+    }
+    .section-head::after { background: linear-gradient(270deg, transparent, var(--line)); }
+    h2 { margin: 0; font-size: 18px; color: var(--gold-light); white-space: nowrap; }
+    .en-label { color: #8293aa; font-size: 9px; letter-spacing: 2px; margin-top: 5px; direction: ltr; }
+    .links { display: grid; grid-template-columns: 1fr 1fr; gap: 11px; }
+    .links a {
+      min-height: 54px; display: flex; align-items: center; justify-content: center; gap: 9px;
+      padding: 12px 10px; border-radius: 13px; color: #f2f4f8;
+      text-decoration: none; font-size: 13px; font-weight: 700;
+      background: linear-gradient(135deg, rgba(29,53,83,.88), rgba(12,29,52,.92));
+      border: 1px solid rgba(180,197,219,.13); transition: .2s ease;
+    }
+    .links a:hover { transform: translateY(-3px); border-color: rgba(217,182,107,.55); background: rgba(35,59,89,.95); }
+    .icon { color: var(--gold); font-size: 17px; }
+    .support-box {
+      text-align: center; padding: 19px 15px 16px;
+      border-radius: 16px; border: 1px solid rgba(217,182,107,.19);
+      background: radial-gradient(ellipse at top, rgba(217,182,107,.10), transparent 72%), rgba(5,17,34,.45);
+    }
+    .support-box p { color: var(--muted); font-size: 13px; line-height: 1.8; margin: 0 0 15px; }
+    .support-btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 9px;
+      min-width: 190px; padding: 13px 24px; border-radius: 12px;
+      color: #17130a; text-decoration: none; font-size: 14px; font-weight: 800;
+      background: linear-gradient(135deg, #f0d99d, #c69b4d);
+      box-shadow: 0 8px 25px rgba(198,155,77,.18); transition: .2s ease;
+    }
+    .support-btn:hover { transform: translateY(-2px); filter: brightness(1.07); }
+    .ticker {
+      margin-top: 15px; overflow: hidden; border: 1px solid rgba(217,182,107,.2);
+      border-radius: 12px; background: rgba(8,22,42,.8); padding: 11px 0;
+      color: var(--gold-light); font-size: 11px; letter-spacing: .5px;
+    }
+    .ticker-track {
+      display: flex; width: max-content; gap: 34px; white-space: nowrap;
+      animation: ticker 23s linear infinite; direction: ltr;
+    }
+    .ticker-track span::before { content: "✦"; color: var(--gold); margin: 0 10px; }
+    @keyframes ticker { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+    footer { text-align: center; margin-top: 23px; color: #718198; font-size: 10px; letter-spacing: 2px; direction: ltr; }
+    @media (max-width: 390px) {
+      body { padding: 32px 13px 25px; }
+      .profile { padding: 26px 17px 21px; }
+      .section { padding: 20px 15px; }
+      .links { grid-template-columns: 1fr; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; animation: none !important; transition: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="top-mark">MJOD1 • OFFICIAL LINKS</div>
+
+    <header class="profile">
+      <img class="avatar" src="https://files.kick.com/images/user/1132289/profile_image/conversion/988bdbff-0158-4a8f-aaab-a8535b93b611-fullsize.webp" alt="صورة MJOD1">
+      <h1>MJOD1</h1>
+      <p class="followers">33.5K FOLLOWERS ON KICK</p>
+      <p class="bio">حيااكم الله جميعاً اخوكم ماجد ان شاء الله تستمتعون</p>
+    </header>
+
+    <section class="section" aria-labelledby="social-title">
+      <div class="section-head">
+        <div>
+          <h2 id="social-title">ساحة التواصل</h2>
+          <div class="en-label">CONNECT WITH MJOD1</div>
+        </div>
+      </div>
+      <nav class="links" aria-label="حسابات MJOD1">
+        <a href="https://kick.com/mjod1" target="_blank" rel="noopener noreferrer"><span class="icon">●</span> Kick</a>
+        <a href="https://whatsapp.com/channel/0029Vb9sYbb47XeKN8iPC71x" target="_blank" rel="noopener noreferrer"><span class="icon">◉</span> WhatsApp</a>
+        <a href="https://vt.tiktok.com/ZS4W1wPFH/" target="_blank" rel="noopener noreferrer"><span class="icon">♫</span> TikTok</a>
+        <a href="https://x.com/majeeeeeddddddd" target="_blank" rel="noopener noreferrer"><span class="icon">𝕏</span> X</a>
+      </nav>
+    </section>
+
+    <section class="section" aria-labelledby="support-title">
+      <div class="section-head">
+        <div>
+          <h2 id="support-title">ساحة الدعم</h2>
+          <div class="en-label">SUPPORT MJOD1</div>
+        </div>
+      </div>
+      <div class="support-box">
+        <p>دعمكم ومساندتكم تعني الكثير ❤️<br>شكراً لكل شخص يساهم في استمرار المحتوى.</p>
+        <a class="support-btn" href="https://tip.dokan.sa/mjod1" target="_blank" rel="noopener noreferrer">
+          <span>✦</span> ادعم الآن
+        </a>
+      </div>
+    </section>
+
+    <div class="ticker" aria-label="رسالة ترحيبية">
+      <div class="ticker-track">
+        <span>حياكم الله في حسابات MJOD1 الرسمية</span>
+        <span>شكراً لدعمكم المستمر</span>
+        <span>تابعونا على جميع المنصات</span>
+        <span>حياكم الله في حسابات MJOD1 الرسمية</span>
+        <span>شكراً لدعمكم المستمر</span>
+        <span>تابعونا على جميع المنصات</span>
+      </div>
+    </div>
+
+    <footer>MJOD1 • ALL RIGHTS RESERVED</footer>
+  </main>
+</body>
+</html>
